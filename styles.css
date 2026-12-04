@@ -107,3 +107,6 @@ h1,h2,h3{line-height:1.2;letter-spacing:-.01em}
   .wa-float{padding:0 14px;width:58px;justify-content:center}
   .cta-row .btn{width:100%}
 }
+
+.cta-row-c{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+@media (max-width:700px){.cta-row-c .btn{width:100%}}

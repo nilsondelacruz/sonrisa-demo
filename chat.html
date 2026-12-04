@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Simulador de WhatsApp – demo · Sonrisa Clínica Dental</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+<div class="demo-banner" role="note"><strong>DEMO / PROTOTIPO</strong> — Simulador de WhatsApp. Clínica ficticia; las citas son de ejemplo.</div>
+
+<div class="stage">
+  <aside class="side">
+    <a class="back" href="index.html">← Volver a la web</a>
+    <h1>Prueba el asistente de citas</h1>
+    <p>Así atiende un consultorio por WhatsApp: tú tocas opciones, el asistente responde al instante y la cita queda registrada.</p>
+    <ol>
+      <li>Escribe <b>hola</b> o toca <b>Agendar cita</b>.</li>
+      <li>Elige servicio, día y hora libre.</li>
+      <li>Deja tu nombre (y correo si quieres un recordatorio).</li>
+    </ol>
+    <p class="mode" id="mode"></p>
+    <button class="reset" id="reset" type="button">Reiniciar conversación</button>
+  </aside>
+
+  <main class="phone" aria-label="Simulador de WhatsApp">
+    <header class="top">
+      <span class="avatar" aria-hidden="true"><svg viewBox="0 0 64 64" width="22" height="22"><path d="M32 14c-6-4-16-1-16 9 0 6 3 8 4 14 1 6 3 13 6 13 4 0 3-9 6-9s2 9 6 9c3 0 5-7 6-13 1-6 4-8 4-14 0-10-10-13-16-9z" fill="#fff"/></svg></span>
+      <div class="who"><b>Sonrisa Clínica Dental</b><small>Simulador de WhatsApp – demo</small></div>
+    </header>
+    <div id="msgs" class="msgs" aria-live="polite"></div>
+    <div class="bar">
+      <input id="inp" type="text" autocomplete="off" placeholder="Escribe un mensaje" aria-label="Mensaje">
+      <button id="send" type="button" aria-label="Enviar"><svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></button>
+    </div>
+    <div id="sheet" class="sheet" hidden>
+      <div class="sheet-in"><div class="sheet-head"><b id="sheetTitle">Opciones</b><button id="sheetClose" type="button" aria-label="Cerrar">✕</button></div><div id="sheetRows"></div></div>
+    </div>
+  </main>
+</div>
+
+<script src="config.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
