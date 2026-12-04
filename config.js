@@ -5,7 +5,7 @@ window.SONRISA_CONFIG = {
   // URL del Custom Webhook de Make (escenario "Sonrisa DEMO - Bot web").
   // Si queda vacío (""), el simulador funciona en MODO LOCAL con horarios de ejemplo.
   // Ejemplo: "https://hook.us2.make.com/xxxxxxxxxxxxxxxxxxxx"
-  MAKE_WEBHOOK_URL: "",
+  MAKE_WEBHOOK_URL: "https://hook.us2.make.com/1cfnef1tn9uyjgf3p7e3yo1hmok58arp",
 
   // Número de WhatsApp en formato internacional, sin "+" ni espacios.
   // Se reemplaza cuando exista el número de negocio (después de aprobar Meta).
@@ -17,3 +17,20 @@ window.SONRISA_CONFIG = {
   address: "Av. Larco 1234, Miraflores, Lima (dirección ficticia)",
   hours: "Lun–Vie 9:00–19:00 · Sáb 9:00–13:00"
 };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
