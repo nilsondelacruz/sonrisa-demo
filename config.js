@@ -9,7 +9,7 @@ window.SONRISA_CONFIG = {
 
   // Número de WhatsApp en formato internacional, sin "+" ni espacios.
   // Se reemplaza cuando exista el número de negocio (después de aprobar Meta).
-  whatsappNumber: "51999999999",
+  whatsappNumber: "51923104322",
   // Mensaje que aparece escrito al abrir el chat de WhatsApp
   whatsappMessage: "Hola, quiero reservar una cita en Sonrisa Clínica Dental (demo)",
 
