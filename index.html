@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonrisa Clínica Dental — Miraflores, Lima (DEMO)</title>
+  <meta name="description" content="Demo / prototipo: landing de una clínica dental ficticia en Miraflores, Lima, con reserva de citas por WhatsApp.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-banner" role="note">
+  <strong>DEMO / PROTOTIPO</strong> — Clínica ficticia creada como ejemplo de automatización con WhatsApp. Datos, precios y testimonios no son reales.
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#inicio" aria-label="Sonrisa Clínica Dental">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="26" height="26"><path d="M32 14c-6-4-16-1-16 9 0 6 3 8 4 14 1 6 3 13 6 13 4 0 3-9 6-9s2 9 6 9c3 0 5-7 6-13 1-6 4-8 4-14 0-10-10-13-16-9z" fill="#fff"/></svg>
+      </span>
+      <span>Sonrisa <small>Clínica Dental</small></span>
+    </a>
+    <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Precios</a>
+      <a href="#como">Cómo reservar</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a class="btn btn-sm" data-wa href="#">Reservar cita</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <span class="pill">Miraflores · Lima</span>
+        <h1>Tu sonrisa, en manos de especialistas. <em>Reserva en 1 minuto por WhatsApp.</em></h1>
+        <p class="lead">Atención dental integral para toda la familia. Escríbenos, elige tu horario y recibe la confirmación y un recordatorio, sin llamadas ni esperas.</p>
+        <div class="cta-row">
+          <a class="btn btn-lg" data-wa href="#"><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Reservar cita por WhatsApp</a>
+          <a class="btn btn-lg btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+        <ul class="trust">
+          <li>✔ Primera evaluación a precio especial</li>
+          <li>✔ Respuesta inmediata, 24/7</li>
+          <li>✔ Recordatorio de tu cita</li>
+        </ul>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="chat">
+          <div class="chat-head"><span class="dot"></span> Sonrisa Clínica Dental <small>demo</small></div>
+          <div class="msg in">¡Hola! 👋 Soy el asistente de Sonrisa. ¿Qué deseas hacer?</div>
+          <div class="msg opts">1️⃣ Agendar cita<br>2️⃣ Precios<br>3️⃣ Ubicación<br>4️⃣ Hablar con una persona</div>
+          <div class="msg out">1</div>
+          <div class="msg in">¡Perfecto! Elige tu horario:<br><b>Mañana 10:00 · 11:30 · 16:00</b></div>
+          <div class="msg out">11:30</div>
+          <div class="msg in">✅ Cita confirmada. Te recordaremos 24 h antes.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap stats-in">
+      <div><b>+5,000</b><span>pacientes atendidos <i>(ejemplo)</i></span></div>
+      <div><b>12 años</b><span>de experiencia <i>(ejemplo)</i></span></div>
+      <div><b>4.9 ★</b><span>valoración promedio <i>(ejemplo)</i></span></div>
+      <div><b>&lt; 1 min</b><span>para reservar tu cita</span></div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section">
+    <div class="wrap">
+      <h2>Servicios</h2>
+      <p class="sub">Todo lo que tu familia necesita para cuidar su sonrisa.</p>
+      <div class="grid g3">
+        <article class="card"><div class="ic">🦷</div><h3>Limpieza y profilaxis</h3><p>Eliminamos sarro y manchas para prevenir caries y encías inflamadas.</p></article>
+        <article class="card"><div class="ic">✨</div><h3>Blanqueamiento dental</h3><p>Tonos más claros en una sola sesión, de forma segura y sin dolor.</p></article>
+        <article class="card"><div class="ic">🩹</div><h3>Resinas y caries</h3><p>Restauramos tus dientes con materiales del color natural de tu sonrisa.</p></article>
+        <article class="card"><div class="ic">😁</div><h3>Ortodoncia</h3><p>Brackets metálicos, estéticos y alineadores para adultos y niños.</p></article>
+        <article class="card"><div class="ic">🔩</div><h3>Implantes dentales</h3><p>Recupera piezas perdidas con soluciones fijas y duraderas.</p></article>
+        <article class="card"><div class="ic">🧒</div><h3>Odontopediatría</h3><p>Atención amable para los más pequeños, en un ambiente tranquilo.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="precios" class="section alt">
+    <div class="wrap">
+      <h2>Precios de referencia</h2>
+      <p class="sub">Montos referenciales en soles (S/) para esta demo. El precio final se confirma tras la evaluación.</p>
+      <div class="price-list">
+        <div class="price"><span>Evaluación + diagnóstico</span><b>S/ 40</b></div>
+        <div class="price"><span>Limpieza dental (profilaxis)</span><b>S/ 120</b></div>
+        <div class="price"><span>Resina / empaste</span><b>desde S/ 150</b></div>
+        <div class="price"><span>Blanqueamiento (1 sesión)</span><b>S/ 450</b></div>
+        <div class="price"><span>Endodoncia (tratamiento de conducto)</span><b>desde S/ 450</b></div>
+        <div class="price"><span>Ortodoncia (brackets metálicos)</span><b>desde S/ 2,200</b></div>
+        <div class="price"><span>Implante dental</span><b>desde S/ 3,200</b></div>
+      </div>
+      <p class="note">* Precios ficticios, solo para fines de demostración.</p>
+    </div>
+  </section>
+
+  <section id="como" class="section">
+    <div class="wrap">
+      <h2>Reserva tu cita en 3 pasos</h2>
+      <div class="grid g3 steps">
+        <div class="step"><span class="n">1</span><h3>Escríbenos</h3><p>Toca el botón y se abre WhatsApp con el mensaje listo.</p></div>
+        <div class="step"><span class="n">2</span><h3>Elige tu horario</h3><p>Te mostramos los días y horas disponibles. Tú eliges.</p></div>
+        <div class="step"><span class="n">3</span><h3>Recibe tu recordatorio</h3><p>Te confirmamos al instante y te avisamos antes de tu cita.</p></div>
+      </div>
+      <div class="center"><a class="btn btn-lg" data-wa href="#"><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Reservar ahora</a></div>
+    </div>
+  </section>
+
+  <section id="testimonios" class="section alt">
+    <div class="wrap">
+      <h2>Lo que dicen nuestros pacientes</h2>
+      <p class="sub">Testimonios de ejemplo, no corresponden a personas reales.</p>
+      <div class="grid g3">
+        <figure class="card quote"><span class="tag">Ejemplo</span><blockquote>“Reservé mi limpieza a las 11 de la noche y al día siguiente ya tenía mi recordatorio. Facilísimo.”</blockquote><figcaption>— Carla M., Surco</figcaption></figure>
+        <figure class="card quote"><span class="tag">Ejemplo</span><blockquote>“Llevé a mis dos hijos. Trato muy amable y me escribieron para recordarme la cita.”</blockquote><figcaption>— Jorge P., San Isidro</figcaption></figure>
+        <figure class="card quote"><span class="tag">Ejemplo</span><blockquote>“Me dieron el precio por WhatsApp sin tener que llamar. Eso se agradece.”</blockquote><figcaption>— Andrea R., Miraflores</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacion" class="section">
+    <div class="wrap loc">
+      <div>
+        <h2>Ubicación y horarios</h2>
+        <ul class="info">
+          <li><b>📍 Dirección</b><span id="addr">Av. Larco 1234, Miraflores, Lima (dirección ficticia)</span></li>
+          <li><b>🕘 Horario</b><span id="hours">Lun–Vie 9:00–19:00 · Sáb 9:00–13:00</span></li>
+          <li><b>💬 WhatsApp</b><span>Atención automática 24/7 y personas en horario de oficina</span></li>
+        </ul>
+        <a class="btn" data-wa href="#">Escribir por WhatsApp</a>
+      </div>
+      <div class="map" role="img" aria-label="Mapa referencial de Miraflores (marcador de posición)">
+        <!-- Para la versión real: reemplazar este bloque por un <iframe> de Google Maps con la dirección real -->
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="400" height="300" fill="#e6f2f0"/>
+          <g stroke="#fff" stroke-width="14" fill="none"><path d="M0 90H400M0 210H400M110 0V300M290 0V300"/></g>
+          <g stroke="#fff" stroke-width="6" fill="none"><path d="M0 150H400M200 0V300M0 40L400 260"/></g>
+          <rect x="130" y="100" width="70" height="40" rx="6" fill="#cfe6e1"/><rect x="310" y="110" width="70" height="80" rx="6" fill="#cfe6e1"/><rect x="20" y="220" width="80" height="60" rx="6" fill="#cfe6e1"/>
+          <path d="M200 76c-14 0-24 10-24 24 0 18 24 44 24 44s24-26 24-44c0-14-10-24-24-24z" fill="#0f766e"/><circle cx="200" cy="100" r="9" fill="#fff"/>
+        </svg>
+        <span class="map-tag">Mapa referencial · Miraflores</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>¿Listo para tu próxima cita?</h2>
+      <p>Escríbenos ahora y reserva en menos de un minuto.</p>
+      <a class="btn btn-lg btn-light" data-wa href="#"><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Reservar cita por WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><b>Sonrisa Clínica Dental</b> — <strong>DEMO / PROTOTIPO</strong>. Clínica ficticia. Sitio y bot de WhatsApp de ejemplo creados para mostrar cómo una pyme puede automatizar sus citas.</p>
+    <p class="small">¿Tienes un consultorio y quieres algo así? Pregunta por <b>“WhatsApp que atiende”</b>.</p>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa href="#" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>Reservar</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24s-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29z"/></symbol>
+</svg>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
